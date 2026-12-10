@@ -1,0 +1,31 @@
+{
+  "experiment_id": "prior_benchmark",
+  "data_path": "../data/processed/labeled_sales_2025.csv",
+  "target_column": "label",
+  "date_column": "sale_date",
+  "development_year": 2025,
+  "development_months": [1, 2, 3, 4, 5, 6],
+  "folds": [
+    {"train_months": [1, 2, 3], "validation_month": 4},
+    {"train_months": [1, 2, 3, 4], "validation_month": 5},
+    {"train_months": [1, 2, 3, 4, 5], "validation_month": 6}
+  ],
+  "features": [
+    "zipcode",
+    "lotarea",
+    "bldgarea",
+    "numfloors",
+    "unitsres",
+    "building_age"
+  ],
+  "model": {
+    "type": "dummy_prior",
+    "params": {}
+  },
+  "random_state": 42,
+  "selected_model_explanation_method": "SHAP",
+  "comparison": {
+    "question": "Do the A3 feature-based models improve on a prior-only benchmark?",
+    "expected_direction": "Logistic Regression and Random Forest are expected to achieve lower Brier scores."
+  }
+}

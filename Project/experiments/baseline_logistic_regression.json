@@ -1,0 +1,35 @@
+{
+  "experiment_id": "baseline_logistic_regression",
+  "data_path": "../data/processed/labeled_sales_2025.csv",
+  "target_column": "label",
+  "date_column": "sale_date",
+  "development_year": 2025,
+  "development_months": [1, 2, 3, 4, 5, 6],
+  "folds": [
+    {"train_months": [1, 2, 3], "validation_month": 4},
+    {"train_months": [1, 2, 3, 4], "validation_month": 5},
+    {"train_months": [1, 2, 3, 4, 5], "validation_month": 6}
+  ],
+  "features": [
+    "zipcode",
+    "lotarea",
+    "bldgarea",
+    "numfloors",
+    "unitsres",
+    "building_age"
+  ],
+  "model": {
+    "type": "logistic_regression",
+    "params": {
+      "alpha": 1.0,
+      "max_iter": 1000,
+      "solver": "lbfgs"
+    }
+  },
+  "random_state": 42,
+  "selected_model_explanation_method": "SHAP",
+  "comparison": {
+    "question": "With the same A3 features, does Random Forest outperform Logistic Regression?",
+    "expected_direction": "Random Forest is expected to achieve a lower Brier score than Logistic Regression."
+  }
+}

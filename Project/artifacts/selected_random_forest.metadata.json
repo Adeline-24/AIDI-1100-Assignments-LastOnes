@@ -1,0 +1,30 @@
+{
+  "version": "a4-selected-rf-v1",
+  "model_type": "RandomForestClassifier",
+  "training_date_range": {
+    "start": "2025-01-02",
+    "end": "2025-06-30"
+  },
+  "training_rows": 3750,
+  "pluto_version": "24v2",
+  "features": [
+    "zipcode",
+    "lotarea",
+    "bldgarea",
+    "numfloors",
+    "unitsres",
+    "building_age"
+  ],
+  "decision_threshold": null,
+  "model_settings": {
+    "n_estimators": 200,
+    "max_depth": 20,
+    "max_features": "sqrt",
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "random_state": 42,
+    "n_jobs": 1
+  },
+  "preprocessing": "The fitted sklearn pipeline includes ZIP one-hot encoding and median imputation.",
+  "scikit_learn_version": "1.10.0"
+}

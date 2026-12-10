@@ -1,0 +1,34 @@
+{
+  "experiment_id": "logistic_regression_without_zip",
+  "data_path": "../data/processed/labeled_sales_2025.csv",
+  "target_column": "label",
+  "date_column": "sale_date",
+  "development_year": 2025,
+  "development_months": [1, 2, 3, 4, 5, 6],
+  "folds": [
+    {"train_months": [1, 2, 3], "validation_month": 4},
+    {"train_months": [1, 2, 3, 4], "validation_month": 5},
+    {"train_months": [1, 2, 3, 4, 5], "validation_month": 6}
+  ],
+  "features": [
+    "lotarea",
+    "bldgarea",
+    "numfloors",
+    "unitsres",
+    "building_age"
+  ],
+  "model": {
+    "type": "logistic_regression",
+    "params": {
+      "alpha": 1.0,
+      "max_iter": 1000,
+      "solver": "lbfgs"
+    }
+  },
+  "random_state": 42,
+  "selected_model_explanation_method": "SHAP",
+  "comparison": {
+    "question": "Does removing ZIP from Logistic Regression worsen performance?",
+    "expected_direction": "Removing ZIP is expected to increase Brier score because ZIP provides location signal."
+  }
+}

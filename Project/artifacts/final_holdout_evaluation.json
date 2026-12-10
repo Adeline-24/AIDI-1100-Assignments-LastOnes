@@ -1,0 +1,12 @@
+{
+  "model_artifact": "selected_random_forest.joblib",
+  "model_version": "a4-selected-rf-v1",
+  "evaluation_date_utc": "2026-12-10T22:11:35.687852+00:00",
+  "holdout_period": "2025-07-01 through 2025-12-31",
+  "rows_scored": 4144,
+  "positive_label_share": 0.5308880308880309,
+  "primary_metric": "brier_score",
+  "brier_score": 0.18875036385618701,
+  "threshold": null,
+  "holdout_used_for_tuning_or_selection": false
+}

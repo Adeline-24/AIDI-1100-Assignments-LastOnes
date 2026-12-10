@@ -1,0 +1,20 @@
+{
+  "sale_date": "2025-01-02",
+  "raw_pluto_inputs": {
+    "zipcode": "11691",
+    "lotarea": "1900",
+    "bldgarea": "880",
+    "numfloors": "1.0000000",
+    "unitsres": "1",
+    "yearbuilt": "1910"
+  },
+  "features": {
+    "zipcode": "11691",
+    "lotarea": 1900,
+    "bldgarea": 880,
+    "numfloors": 1,
+    "unitsres": 1,
+    "building_age": 115
+  },
+  "model_probability": 0.08471537519050568
+}
