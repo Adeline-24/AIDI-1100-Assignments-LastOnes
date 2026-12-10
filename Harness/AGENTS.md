@@ -26,7 +26,8 @@ guide and its linked inputs.
 
 The local skills live under `.agents/skills/`. Start with the A3 skill selector
 when doing design work; load a companion skill only when its job is relevant.
-These are assignment-specific adaptations, not installed upstream packages.
+Use `ketchup` for a project-status recap. These are assignment-specific
+adaptations, not installed upstream packages.
 
 ## Working with the student
 

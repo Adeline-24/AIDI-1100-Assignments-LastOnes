@@ -7,10 +7,10 @@ description: Check the agent's understanding of the student's goal before conseq
 
 Before a major action or when the request could be misunderstood:
 
-1. Restate the goal, scope, expected output, and important constraints in plain
+1. Restate the requested outcome, scope, and important constraints in plain
    words.
-2. Separate what the student explicitly asked for from assumptions.
-3. Invite correction and wait when the misunderstanding could change the work.
+2. Separate what the student said from assumptions or proposed choices.
+3. Invite correction and wait if a misunderstanding could change the work.
 
 Don't repeat this before every small or reversible step. Don't treat agreement
 with the restatement as approval for actions the student has not authorized.

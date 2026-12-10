@@ -16,6 +16,8 @@ Use this as the A3 skill selector. Do not load every skill for every turn.
 - Use [bro](../bro/SKILL.md) when the student asks for simpler wording.
 - Use [handoff](../handoff/SKILL.md) when the student asks to pause or switch
   sessions.
+- Use [ketchup](../ketchup/SKILL.md) when the student asks for a status
+  recap; check canonical files and distinguish completed work from open choices.
 
 Treat `Project/references/Assignment3.md` as the requirements authority and
 `Harness/LECTURE_NOTES.md` as design guidance. Keep the official label,
