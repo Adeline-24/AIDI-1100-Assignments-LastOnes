@@ -3,3 +3,7 @@ pandas
 openpyxl
 scikit-learn>=1.10
 shap
+fastapi
+uvicorn
+httpx
+joblib

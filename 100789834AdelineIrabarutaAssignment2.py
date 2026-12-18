@@ -1,11 +1,3 @@
-from fastapi import FastAPI
+"""Assignment 2 app entry point, extended with Assignment 5 endpoints."""
 
-app = FastAPI()
-
-
-
-@app.get("/add")
-def add_numbers(x: int, y: int):
-    total = x + y
-    return {"sum": total}
-
+from Project.src.api import app
